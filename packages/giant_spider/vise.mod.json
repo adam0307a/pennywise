@@ -1,0 +1,8 @@
+{
+  "schema": "vise.mod.v1",
+  "id": "giant_spider",
+  "name": "Zifir, Kasvet, Pennywise and Giant Spider",
+  "version": "0.14.2",
+  "entry": "scripts/main.luau",
+  "load_order": 0
+}

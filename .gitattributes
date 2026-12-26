@@ -1,0 +1,4 @@
+# Every file exactly as it is on the disk.
+* -text
+*.zdr binary
+*.ztyp binary
