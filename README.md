@@ -56,9 +56,9 @@ If something does not work, look for `giant_spider` in `vise.log`, beside `vise_
 | E | Wrap somebody up |
 | G | Web trap, also between two trees or buildings |
 
-## Two sounds are missing
+## Two sounds from a film
 
-The clown's greeting (`hello.wav`) and the creepy sound (`creep.wav`) were cut from a film, so they are not here. The mod works without them. To hear something there, put your own files (WAV, 16 bit, mono, 44100 Hz) into `packages/giant_spider/assets/sounds/`.
+The clown's greeting (`hello.wav`) and the creepy sound (`creep.wav`) were cut from a film and belong to its owners. The mod also works without them: delete them, or put your own files (WAV, 16 bit, mono, 44100 Hz) in their place in `packages/giant_spider/assets/sounds/`.
 
 ## Known problems
 
@@ -88,7 +88,7 @@ GTA 6 PC için tek kişilik oyun modu. **Pennywise**, **Zifir**, **Kasvet** ya d
 4. `stream` içindeki bütün klasörleri, aynı yerdeki `mods/stream` içine kopyala.
 5. Oyunu aç, **F3** ile yaratığını seç, Enter'a bas. Ayarlar **F2**.
 
-Palyaçonun selamı (`hello.wav`) ve ürkütücü ses (`creep.wav`) filmden kesildiği için burada yok. Mod onlarsız da çalışır, istersen aynı adla kendi seslerini koyabilirsin.
+Palyaçonun selamı (`hello.wav`) ve ürkütücü ses (`creep.wav`) filmden kesildi, hakları filmin sahiplerine ait. Mod onlarsız da çalışır, istersen aynı adla kendi seslerini koyabilirsin.
 
 ## Credits
 

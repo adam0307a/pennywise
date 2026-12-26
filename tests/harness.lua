@@ -422,7 +422,7 @@ local function start(opts)
                 if opts.no_sound then error("no device") end
                 check(how.volume > 0 and how.volume <= 4 and x - x == 0, "bad sound")
                 local f = io.open("packages/giant_spider/" .. file:gsub("^@/", ""), "rb")
-                -- The two voices are not in the repository (see README.md): they count as 5.4 s long.
+                -- The two voices may be left out (see README.md): they count as 5.4 s long.
                 local size = 480000
                 check(f or file:find("/hello.wav", 1, true) or file:find("/creep.wav", 1, true), "no file " .. file)
                 if f then

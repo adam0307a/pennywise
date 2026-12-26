@@ -347,7 +347,7 @@ test("every take of every sound is there, in the form the game can play", functi
     for name, path in pairs(seen) do
         n = n + 1
         local f = io.open(path, "rb")
-        -- The two voices are not in the repository (see README.md).
+        -- The two voices may be left out (see README.md).
         check(f or name == "hello.wav" or name == "creep.wav", name .. " is missing")
         local head, size = "RIFF" .. ("."):rep(16) .. "\1\0\1\0\68\172\0\0" .. ("."):rep(6) .. "\16\0", 0
         if f then
