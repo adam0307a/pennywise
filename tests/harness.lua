@@ -422,9 +422,13 @@ local function start(opts)
                 if opts.no_sound then error("no device") end
                 check(how.volume > 0 and how.volume <= 4 and x - x == 0, "bad sound")
                 local f = io.open("packages/giant_spider/" .. file:gsub("^@/", ""), "rb")
-                check(f, "no file " .. file)
-                local size = f:seek("end")
-                f:close()
+                -- The two voices are not in the repository (see README.md): they count as 5.4 s long.
+                local size = 480000
+                check(f or file:find("/hello.wav", 1, true) or file:find("/creep.wav", 1, true), "no file " .. file)
+                if f then
+                    size = f:seek("end")
+                    f:close()
+                end
                 table.insert(g.sounds, file:match("([%a]+)[_%d]*%.wav$"))
                 -- Every sound is as long as its file.
                 g.playing[#g.sounds] = { name = g.sounds[#g.sounds], ends = g.time + (size - 44) / 88200, at = { x, y, z } }
